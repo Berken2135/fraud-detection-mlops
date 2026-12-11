@@ -28,6 +28,7 @@ CI/CD.
 - [Exploratory data analysis](#exploratory-data-analysis)
 - [Model results](#model-results)
 - [Drift monitoring & automated retraining](#drift-monitoring--automated-retraining)
+- [IT Audit](#it-audit)
 - [Design decisions](#design-decisions)
 - [Known limitations](#known-limitations)
 - [Future improvements](#future-improvements)
@@ -301,6 +302,13 @@ validation set instead.
   days/weeks later via chargebacks), so a fresh split stands in for "a new
   batch of data" to demonstrate the drift → retrain → conditional-promote
   mechanics. Noted as a known simplification, not hidden.
+
+## IT Audit
+
+A self-performed **IT General Controls (ITGC)** review of this project (access
+management, change management, IT operations, security) lives in
+[`audit/ITGC_Audit_Report.md`](audit/ITGC_Audit_Report.md), with the full
+control-by-control evidence in [`audit/Control_Matrix.csv`](audit/Control_Matrix.csv).
 
 ## Known limitations
 
